@@ -20,6 +20,6 @@ Frontend design skill: design planning, typography, color and layout guidance fo
 
 Create, edit, and analyze Excel workbooks (.xlsx, .xlsm, .csv): formulas and recalculation, number formats, charts, cleanup of messy tabular data, and standard spreadsheet deliverables.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0014-p31)
+[Skill 仓库](https://github.com/chymbyted/skill-r0014-p54)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0014-p31/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0014-p54/releases/latest/download/skill.zip)
