@@ -11,12 +11,11 @@ Internal communication writing pack: format guides and examples for 3P updates, 
 
 ## frontend-design
 
-Guidance for distinctive, intentional visual design when building web pages and static HTML: typography, color, layout, and copy for personal pages, portfolios, landing pages, and reports.
+Frontend design skill: design planning, typography, color and layout guidance for building distinctive web pages.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0014-p17)
+[Skill 仓库](https://github.com/chymbyted/skill-r0014-p39)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0014-p17/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0014-p39/releases/latest/download/skill.zip)
 ## xlsx
 
 Create, edit, and analyze Excel workbooks (.xlsx, .xlsm, .csv): formulas and recalculation, number formats, charts, cleanup of messy tabular data, and standard spreadsheet deliverables.
