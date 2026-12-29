@@ -16,3 +16,11 @@ Guidance for distinctive, intentional visual design when building web pages and 
 [Skill 仓库](https://github.com/chymbyted/skill-r0014-p17)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0014-p17/releases/latest/download/skill.zip)
+
+## xlsx
+
+Create, edit, and analyze Excel workbooks (.xlsx, .xlsm, .csv): formulas and recalculation, number formats, charts, cleanup of messy tabular data, and standard spreadsheet deliverables.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0014-p31)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0014-p31/releases/latest/download/skill.zip)
