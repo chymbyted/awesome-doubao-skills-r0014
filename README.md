@@ -25,8 +25,8 @@ Create, edit, and analyze Excel workbooks (.xlsx, .xlsm, .csv): formulas and rec
 
 ## docx
 
-Word 文档处理技能：创建、编辑、批注和校验 .docx 报告，含 Office 文档规范与 scripts/office 工具集。
+Word 文档技能：创建、编辑、批注与校验 .docx 文件，含脚本与模板。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0014-p140)
+[Skill 仓库](https://github.com/chymbyted/skill-r0014-p154)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0014-p140/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0014-p154/releases/latest/download/skill.zip)
