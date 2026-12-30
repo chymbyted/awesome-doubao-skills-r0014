@@ -3,12 +3,11 @@ Third-party skill listings
 
 ## internal-comms
 
-Internal communication writing pack: format guides and examples for 3P updates, company newsletters, FAQ answers, status reports and project progress notices.
+内部沟通文稿写作技能：按 3P、公司通讯、FAQ 等格式规范生成内部通报与项目进展更新。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0014-p8)
+[Skill 仓库](https://github.com/chymbyted/skill-r0014-p91)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0014-p8/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0014-p91/releases/latest/download/skill.zip)
 ## frontend-design
 
 Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one.
