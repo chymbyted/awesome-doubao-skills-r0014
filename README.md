@@ -25,8 +25,8 @@ Create, edit, and analyze Excel workbooks (.xlsx, .xlsm, .csv): formulas and rec
 
 ## docx
 
-Create, edit and validate Word documents (.docx) on Windows: report layout, headings, tables, tracked changes and schema checks for polished Word deliverables.
+Word 文档处理技能：创建、编辑、批注和校验 .docx 报告，含 Office 文档规范与 scripts/office 工具集。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0014-p129)
+[Skill 仓库](https://github.com/chymbyted/skill-r0014-p140)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0014-p129/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0014-p140/releases/latest/download/skill.zip)
