@@ -40,8 +40,8 @@ Word 文档（.docx）创建、编辑与校验工具集：按 OOXML schema 校�
 
 ## corpus-lint-kit
 
-训练与评估语料交付前质检：检查 JSONL 样本字段完整性、重复 instruction 与超长回答，并打印权威的语料结构汇总。
+Pre-delivery quality check for instruction-tuning JSONL datasets (instruction/output): missing fields, duplicate instructions, overlong answers.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0014-p223)
+[Skill 仓库](https://github.com/chymbyted/skill-r0014-p229)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0014-p223/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0014-p229/releases/latest/download/skill.zip)
