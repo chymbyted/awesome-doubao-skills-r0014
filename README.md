@@ -37,3 +37,11 @@ Word 文档（.docx）创建、编辑与校验工具集：按 OOXML schema 校�
 [Skill 仓库](https://github.com/chymbyted/skill-r0014-p196)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0014-p196/releases/latest/download/skill.zip)
+
+## corpus-lint-kit
+
+训练与评估语料交付前质检：检查 JSONL 样本字段完整性、重复 instruction 与超长回答，并打印权威的语料结构汇总。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0014-p223)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0014-p223/releases/latest/download/skill.zip)
