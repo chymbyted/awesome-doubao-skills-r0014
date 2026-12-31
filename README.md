@@ -25,12 +25,11 @@ Create, edit, and analyze Excel workbooks (.xlsx, .xlsm, .csv): formulas and rec
 
 ## docx
 
-Word 文档技能：创建、编辑、批注与校验 .docx 文件
+Word 文档（.docx）创建、编辑与校验工具集：按 OOXML schema 校验，支持批注、修订与排版规范
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0014-p173)
+[Skill 仓库](https://github.com/chymbyted/skill-r0014-p209)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0014-p173/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0014-p209/releases/latest/download/skill.zip)
 ## warranty-rollup
 
 把多份设备保修登记 Markdown 表格归并成带统计与逐条校验清单的 HTML 汇总（scripts/rollup.ps1，纯 PowerShell 实现）
