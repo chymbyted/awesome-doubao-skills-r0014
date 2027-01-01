@@ -25,11 +25,11 @@ Create, edit, and analyze Excel workbooks (.xlsx, .xlsm, .csv): formulas and rec
 
 ## docx
 
-Word document toolkit for creating, editing and validating .docx files, including tracked changes, comments and rendering.
+Create, read, edit, and validate Word (.docx) documents: docx-js generation, tracked changes, comments, XSD validation, and rendering previews.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0014-p291)
+[Skill 仓库](https://github.com/chymbyted/skill-r0014-p308)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0014-p291/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0014-p308/releases/latest/download/skill.zip)
 ## warranty-rollup
 
 把多份设备保修登记 Markdown 表格归并成带统计与逐条校验清单的 HTML 汇总（scripts/rollup.ps1，纯 PowerShell 实现）
